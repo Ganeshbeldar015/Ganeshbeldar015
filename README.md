@@ -5,7 +5,7 @@ I am a second-year Engineering student specializing in Artificial Intelligence a
 I have experience working with the MERN Stack, Python, Machine Learning, and modern web technologies, developing projects that combine intelligent systems with user-friendly applications.
 I actively participate in hackathons, contribute to open-source projects, and continuously explore emerging technologies. Currently, I am focused on expanding my knowledge in Generative AI, Backend Development, Cloud Computing, and scalable software systems.
 
-
+![](https://komarev.com/ghpvc/?username=Ganeshbeldar015&label=Profile+Views&color=0e75b6&style=flat)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr_ganu_kumavat_07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ganesh-bhaktaraj-beldar-00589335b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ganeshbeldar.ug@gmail.com) 
