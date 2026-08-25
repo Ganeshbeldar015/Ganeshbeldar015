@@ -1,7 +1,7 @@
 # 💫 About Me
 
 Hi, I'm **Ganesh Bhaktaraj Beldar**.
-I am a second-year Engineering student specializing in Artificial Intelligence and Data Science. Passionate about AI, Data Science, and Full-Stack Web Development, I enjoy building innovative and impactful solutions that solve real-world problems.
+I am a Third-year Engineering student specializing in Artificial Intelligence and Data Science. Passionate about AI, Data Science, and Full-Stack Web Development, I enjoy building innovative and impactful solutions that solve real-world problems.
 I have experience working with the MERN Stack, Python, Machine Learning, and modern web technologies, developing projects that combine intelligent systems with user-friendly applications.
 I actively participate in hackathons, contribute to open-source projects, and continuously explore emerging technologies. Currently, I am focused on expanding my knowledge in Generative AI, Backend Development, Cloud Computing, and scalable software systems.
 
